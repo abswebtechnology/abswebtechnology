@@ -1,23 +1,22 @@
-# Saidu Bah-Duzum Amos
+# Amos Bah-Duzum Saidu
 
-### Full-Stack Developer | Founder, ABS Web Technologies Ltd | IT & Cybersecurity Consultant
+### Full-Stack Software Developer | Cybersecurity Specialist | Founder, ABS Web Technologies Ltd
 
-I’m a **Full-Stack Developer with 6+ years of hands-on experience** building, deploying, and maintaining web applications, custom management systems, APIs, CMS platforms, e-commerce solutions, booking systems, dashboards, and mobile applications.
+I am a **full-stack software developer and cybersecurity specialist with six years of professional experience**. I build responsive websites, web applications, custom content management systems, appointment booking platforms and database-driven solutions for businesses and organisations.
 
 📍 **Abuja, Nigeria**  
-🌍 Open to **remote, hybrid, on-site, international, and relocation opportunities**  
-💼 Open to **full-time, contract, freelance, part-time, and internship opportunities**
+🌍 Open to **remote, hybrid, on-site and international opportunities**  
+💼 Open to **full-time, contract, freelance and part-time opportunities**
 
 ---
 
 ## 👨‍💻 About Me
 
-- Founder & Full-Stack Developer / Project Lead at **ABS Web Technologies Ltd**
-- Software Developer / Web Designer at **InterWeb Satcom Limited**
-- Lecturer – Computer Science at **Vine Polytechnic**
-- Served **47 clients** and delivered **15 digital projects**
-- Client experience across **Nigeria, the United Kingdom, Portugal, and the Democratic Republic of Congo**
-- Led and coordinated cross-functional project teams of up to **17 people**
+- **Founder & Software Developer — ABS Web Technologies Ltd** (2023–Present)
+- **Software Developer & Web Designer — InterWeb Satcom Limited** (2020–Present)
+- Master's degree in Cybersecurity and Digital Forensics — Bingham University (2024)
+- B.Sc. in Computer Science — Bingham University (2020)
+- NCE — Federal College of Education, Yola (2015)
 
 ---
 
@@ -38,11 +37,18 @@ I’m a **Full-Stack Developer with 6+ years of hands-on experience** building, 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
 
-### Databases
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+
+### Databases & Backend Services
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+### CMS & Website Design
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Elementor Theme Builder](https://img.shields.io/badge/Elementor_Theme_Builder-92003B?style=flat-square&logo=elementor&logoColor=white)
 
 ### Tools, Deployment & Mobile
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -50,7 +56,6 @@ I’m a **Full-Stack Developer with 6+ years of hands-on experience** building, 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
 ---
@@ -70,32 +75,20 @@ I’m a **Full-Stack Developer with 6+ years of hands-on experience** building, 
 
 ---
 
-## 🌟 Selected Work
+## 🌟 Selected Projects
 
-### Thelish Eye Hospital Management CMS & Digital Platform
-Hospital management CMS and public-facing digital platform with Super Admin/Admin access, appointment booking, enquiries, content management, and secure administration.  
-**Stack:** PHP · React.js · MySQL  
-[**Case Study**](https://github.com/abswebtechnology/thelish-eye-hospital-cms-case-study) · [**Live Website**](https://www.thelisheye.com/)
-
-### ABS Web Technologies Ltd
-Corporate and portfolio platform showcasing services, team members, completed projects, and live client solutions.  
-**Stack:** PHP · React.js · MySQL  
-[**Case Study**](https://github.com/abswebtechnology/abs-web-technologies-case-study) · [**Live Website**](https://abswebtech.net/)
-
-### InterWeb Satcom Limited
-Corporate IT and connectivity platform presenting services, solutions, projects, technologies, and support offerings.  
-**Stack:** PHP · React.js · MySQL  
-[**Case Study**](https://github.com/abswebtechnology/interweb-satcom-corporate-platform-case-study) · [**Live Website**](https://www.interweb.ng/)
-
-### Leadership Mind School
-Leadership-development and coaching platform supporting programs, executive coaching, master classes, and personalized coaching applications.  
-**Stack:** PHP · React.js · MySQL  
-[**Case Study**](https://github.com/abswebtechnology/leadership-mind-school-case-study) · [**Live Website**](https://www.zoelms.com/)
-
-### Earn More With Along – Mobile App
-Collaborative full-stack mobile application project covering frontend, backend, APIs, database integration, authentication, testing, and deployment.  
-**Stack:** Flutter · REST APIs · Authentication · Database Integration  
-[**Live Android App**](https://play.google.com/store/apps/details?id=com.alongtransportng.driver&pli=1)
+| Project | Technologies | Links |
+|---|---|---|
+| Haven Behavioral Health — custom healthcare CMS, admin dashboard and patient booking | React.js, TypeScript, Laravel, PHP, PostgreSQL, MariaDB | [Website](https://havenbhealth.com/) |
+| Thelish Eye Centre — healthcare CMS and appointment management | React.js, Laravel, PHP, PostgreSQL | [Website](https://thelisheye.com/) · [Case study](https://github.com/abswebtechnology/thelish-eye-hospital-cms-case-study) |
+| InterWeb Satcom Limited — corporate ICT website | React.js, PHP, MySQL | [Website](https://www.interweb.ng/) · [Case study](https://github.com/abswebtechnology/interweb-satcom-corporate-platform-case-study) |
+| Arif Investment Nigeria Limited — corporate website | React.js, TypeScript, PHP, MySQL | [Website](https://arifinvestment.com/) |
+| Dr Mary Abioye — personal and ministry website | React.js, TypeScript, PHP, MySQL | [Website](https://drmaryabioye.org/) |
+| Place of Peace Investment Limited — corporate website | React.js, TypeScript, PHP, MySQL | [Website](https://placeofpeace.ng/) |
+| Chapman Computers Limited — corporate WordPress website | WordPress, Elementor Theme Builder, PHP, MySQL | [Website](https://www.chapmancomputers.ng/) |
+| Leadership Mind School — education and coaching website | WordPress, Elementor Theme Builder, PHP, MySQL | [Website](https://www.zoelms.com/) · [Case study](https://github.com/abswebtechnology/leadership-mind-school-case-study) |
+| ABS Web Technologies Ltd — corporate and portfolio platform | React.js, Vite, Framer Motion, PHP | [Website](https://abswebtech.net/) · [Case study](https://github.com/abswebtechnology/abs-web-technologies-case-study) |
+| Earn More With Along — collaborative mobile application | Flutter, REST APIs, authentication, database integration | [Android app](https://play.google.com/store/apps/details?id=com.alongtransportng.driver&pli=1) |
 
 > **Note:** Some client source code is private or confidential. Where code cannot be published publicly, I showcase the live product and project case study instead.
 
