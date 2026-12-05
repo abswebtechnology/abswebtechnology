@@ -18,7 +18,6 @@ I’m a **Full-Stack Developer with 6+ years of hands-on experience** building, 
 - Served **47 clients** and delivered **15 digital projects**
 - Client experience across **Nigeria, the United Kingdom, Portugal, and the Democratic Republic of Congo**
 - Led and coordinated cross-functional project teams of up to **17 people**
-- Mentored **100+ undergraduate and postgraduate students** in software development, project implementation, research methodology, and technical documentation
 
 ---
 
